@@ -1,0 +1,6 @@
+# Build/IDE junk
+node_modules/
+target/
+.DS_Store
+.idea/
+*.class
